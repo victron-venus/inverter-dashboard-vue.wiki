@@ -6,9 +6,10 @@ The browser UI is built here and delivered through the Python and Go backends. D
 - [Alerts and system notifications](Notifications)
 - [Troubleshooting](Troubleshooting)
 - [Development](Development)
-- [Localization](https://github.com/victron-venus/inverter-dashboard-vue/blob/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/docs/localization.md)
-- [Localized README entry points](https://github.com/victron-venus/inverter-dashboard-vue/blob/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/README.md#languages-and-documentation)
+- [Process and results](Process-and-results)
+- [Localization](https://github.com/victron-venus/inverter-dashboard-vue/blob/f8f78f182f614ca16c07bfbd9479b088f3acff2c/docs/localization.md)
+- [Localized README entry points](https://github.com/victron-venus/inverter-dashboard-vue/blob/f8f78f182f614ca16c07bfbd9479b088f3acff2c/README.md#languages-and-documentation)
 
-![Architecture](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-vue/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/docs/assets/architecture.svg)
+![Architecture](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-vue/f8f78f182f614ca16c07bfbd9479b088f3acff2c/docs/assets/architecture.svg)
 
 These versioned files are the reviewable source for the published GitHub wiki. Keep credentials and private installation layouts out of both copies.

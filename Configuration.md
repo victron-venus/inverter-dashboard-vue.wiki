@@ -2,7 +2,7 @@
 
 ## Private deployment
 
-Install the Python or Go backend and serve its SPA, `/api/*` and `/ws` from one origin. The backend holds MQTT, IGW and Home Assistant credentials. The browser receives state, permitted configuration and capability flags. Use [the HTTPS profile](https://github.com/victron-venus/inverter-dashboard-vue/blob/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/deploy/https/README.md) for a custom host; keep authentication and certificate checks enabled.
+Install the Python or Go backend and serve its SPA, `/api/*` and `/ws` from one origin. The backend holds MQTT, IGW and Home Assistant credentials. The browser receives state, permitted configuration and capability flags. Use [the HTTPS profile](https://github.com/victron-venus/inverter-dashboard-vue/blob/f8f78f182f614ca16c07bfbd9479b088f3acff2c/deploy/https/README.md) for a custom host; keep authentication and certificate checks enabled.
 
 Configure Home buttons in the backend with an entity, label, order and enabled flag. Preserve existing entries when adding a device. A privacy helper such as `switch.camera_privacy` has the ON/OFF semantics defined by that HA helper; this UI adds no inversion. Section preferences are in Settings. Disabled or inactive appliances are hidden; unknown states remain unavailable.
 
@@ -19,4 +19,4 @@ Alternatively set `window.__INVERTER_PUBLIC__ = { enabled: true, snapshotPath: '
 
 ## Preferences
 
-Settings contains language, visibility, tariff tools and notification preferences. [Localization](https://github.com/victron-venus/inverter-dashboard-vue/blob/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/docs/localization.md) covers browser matching and fallback. [Tariffs](https://github.com/victron-venus/inverter-dashboard-vue/blob/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/docs/electricity-tariffs.md) covers controller/local plans, seasons and interval data. A language change does not change a controller time zone or tariff.
+Settings contains language, visibility, tariff tools and notification preferences. [Localization](https://github.com/victron-venus/inverter-dashboard-vue/blob/f8f78f182f614ca16c07bfbd9479b088f3acff2c/docs/localization.md) covers browser matching and fallback. [Tariffs](https://github.com/victron-venus/inverter-dashboard-vue/blob/f8f78f182f614ca16c07bfbd9479b088f3acff2c/docs/electricity-tariffs.md) covers controller/local plans, seasons and interval data. A language change does not change a controller time zone or tariff.

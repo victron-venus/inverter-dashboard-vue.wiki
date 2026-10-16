@@ -4,7 +4,7 @@
 
 Native Victron events carry occurrence time. Reconnecting and receiving an old event must not change that time to now. Missing time is explicitly unavailable; future time is not silently clamped. Dismissal, acknowledgement and physical alarm state are distinct. History and replay suppression are bounded, not a permanent alarm archive.
 
-![Event lifecycle](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-vue/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/docs/assets/event-lifecycle.svg)
+![Event lifecycle](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-vue/f8f78f182f614ca16c07bfbd9479b088f3acff2c/docs/assets/event-lifecycle.svg)
 
 ## System delivery
 
