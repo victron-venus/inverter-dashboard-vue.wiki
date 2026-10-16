@@ -1,10 +1,14 @@
-# Inverter Dashboard UI
+# Inverter Dashboard documentation
 
-Shared Vue interface for the Python and Go dashboards. The backends own connections, credentials and command authorization; the browser presents current state.
+The browser UI is built here and delivered through the Python and Go backends. Desktop is a separate native application and a behavioral reference.
 
-- [Repository and setup](https://github.com/victron-venus/inverter-dashboard-vue#readme)
-- [Controller contract](https://github.com/victron-venus/inverter-dashboard-vue/blob/main/docs/controller-contract.md)
-- [Release strategy](https://github.com/victron-venus/inverter-dashboard-vue/blob/main/RELEASING.md)
-- [Security reporting](https://github.com/victron-venus/inverter-dashboard-vue/blob/main/SECURITY.md)
+- [Configuration](Configuration)
+- [Alerts and system notifications](Notifications)
+- [Troubleshooting](Troubleshooting)
+- [Development](Development)
+- [Localization](https://github.com/victron-venus/inverter-dashboard-vue/blob/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/docs/localization.md)
+- [Localized README entry points](https://github.com/victron-venus/inverter-dashboard-vue/blob/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/README.md#languages-and-documentation)
 
-Frontend source changes reach installed dashboards only after asset adoption and a backend update.
+![Architecture](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-vue/6bcfd8d3351dfdddbb44f6c1d61e9f5840303dd5/docs/assets/architecture.svg)
+
+These versioned files are the reviewable source for the published GitHub wiki. Keep credentials and private installation layouts out of both copies.
