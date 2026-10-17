@@ -1,1 +1,1 @@
-Documentation source: [f8f78f182f61](https://github.com/victron-venus/inverter-dashboard-vue/tree/f8f78f182f614ca16c07bfbd9479b088f3acff2c/docs/wiki). Wiki publication does not indicate a software release or deployment.
+Process and results and Troubleshooting were refreshed from [3e6b6d9e9ac0](https://github.com/victron-venus/inverter-dashboard-vue/tree/3e6b6d9e9ac0d52e9668532dc5a936f8c6e8ec29/docs/wiki). Other pages retain their previously published source links. Wiki publication does not indicate a software release or deployment.
